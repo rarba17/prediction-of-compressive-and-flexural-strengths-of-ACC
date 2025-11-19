@@ -1,0 +1,14 @@
+
+Python 3.8+
+
+pandas
+
+numpy
+
+scikit-learn
+
+tensorflow (2.x)
+
+joblib
+
+matplotlib (for benchmarking plots)
